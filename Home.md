@@ -78,3 +78,5 @@ The estate is already large. Prefer coherence and progression over blind addon c
 - runtime local-model output is untrusted and non-load-bearing
 - UNKNOWN is not zero; absence of logged failure is not proof of function
 - performance changes require settled, comparable evidence
+
+<!-- e2e probe -->
